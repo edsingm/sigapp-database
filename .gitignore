@@ -1,3 +1,7 @@
 # Dados persistidos do PostgreSQL
 data/*
 !data/.gitkeep
+data.pg18.bak/
+
+# Dump temporário da migração 18 → 16
+.migration-pg18-to-16/
